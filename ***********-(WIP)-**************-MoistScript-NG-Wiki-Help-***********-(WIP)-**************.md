@@ -95,27 +95,20 @@ Destroy Projectiles
 
 <hr>
 
+# Moists Weapon Mods
 
-
-## Moists Weapon Mods
-
-```
-Moists Orbital Gun
- Better than the impact orbital strike in MoistScript 2.x.x.x
+**Moists Orbital Gun**
+> Better than the impact orbital strike in MoistScript 2.x.x.x
  Shots are more reliable & all Explosions are Orbital Explosions with Actual Orbital Sound and PTFX
 
 Homing Aim
-	Shoot Aditional Homing Missile at target your aiming attack
+> Shoot Aditional Homing Missile at target your aiming attack
 	
 Better Vehicle Lockon Missiles <delay modifier>
-	Shoots additional Lockon Missiles at locked on target, clears target each after each shot to ensure next shot is fired at the correct target
-	shots should look more legit 500 delay or more
+> Shoots additional Lockon Missiles at locked on target, clears target each after each shot to ensure next shot is fired at the correct target, shots should look more legit 500 delay or more
 	
 Better Vehicle Lockon Missiles v2 <delay modifier>
-	Enhanced Version this will Lockon to the driver rather than Vehicle so if they were to eject/bail from vehicle before missile gets their vehicle
-	the Enhanced Missile will lock onto their ped for a nice Bail Fail!
-	Shoots additional Lockon Missiles at locked on target, clears target each after each shot to ensure next shot is fired at the correct target
-	shots should look more legit 500 delay or more
+> Enhanced Version this will Lockon to the driver rather than Vehicle so if they were to eject/bail from vehicle before missile gets their vehicle	the Enhanced Missile will lock onto their ped for a nice Bail Fail! Shoots additional Lockon Missiles at locked on target, clears target each after each shot to ensure next shot is fired at the correct target shots should look more legit 500 delay or more.
 
 Vehicle Missiles from my Ass <delay modifier>
 	Shoots additional Lockon Missiles at locked on target, this version Keeps the last Target and shoots missiles locked onto the target even if the target
