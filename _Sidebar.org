@@ -2,5 +2,7 @@
 
 |Wiki Page Contents|Link|
 |Installation & Setup|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup]]|
+|Script (In Game) Features|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features]]|
+
 
 * Wiki Under Construction
