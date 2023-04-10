@@ -1,7 +1,6 @@
  [[https://github.com/IN2-Moist/2Take1-Moist-Script][Moist Script Repo]]
 
-|Name|SCID|TOKEN|
-|||This is a Test|
-
+|Wiki Page Contents|Link|
+|Installation & Setup|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup]]|
 
 * Wiki Under Construction
