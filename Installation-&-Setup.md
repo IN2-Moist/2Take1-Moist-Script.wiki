@@ -20,6 +20,7 @@
 * MoistScript_PlayerHistory_Module.lua
 * MoistScript_ScriptLoader_Module.lua
 * MoistScript_Translate_Module.lua
+* MoistScript_Teleport_Module.lua
 * Moist_InteriorLibs.lua
 * Moist_Translate.lua
 * PedConfigFlags.lua
@@ -30,7 +31,7 @@
 
 #### \2Take1Menu\scripts\
 
-MoistScript_NextGen3015.lua
+MoistScript_NextGen3016.lua
 
 #### Before Starting the Script
 
