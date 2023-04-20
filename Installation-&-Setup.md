@@ -29,9 +29,15 @@
 * vehlist.ini
 * Zones.lua
 
-#### \2Take1Menu\scripts\
+>\2Take1Menu\scripts\
 
-MoistScript_NextGen3016.lua
+MoistScript_NextGen3018.luac
+
+>(Main Script) `MoistScript_NextGen` (Current Version Number without the **`.`**) `.luac`
+>
+>So Version 3.0.1.9 will be named: **`MoistScript_NextGen3018.luac`**
+
+
 
 #### Before Starting the Script
 
