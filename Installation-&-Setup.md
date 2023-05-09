@@ -22,7 +22,7 @@
 * MoistScript_Translate_Module.lua
 * MoistScript_Teleport_Module.lua
 * Moist_InteriorLibs.lua
-* Moist_Translate.lua
+* MoistScript_ScriptTranslation.lua
 * PedConfigFlags.lua
 * pedlist.ini
 * Recent_Spam_Chat_Text.txt
