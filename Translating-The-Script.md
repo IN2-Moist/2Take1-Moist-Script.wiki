@@ -1,3 +1,9 @@
+<hr>
+
+#  (Incomplete WIP)
+
+<hr>
+
 # Translating MoistScript NG To Another Language
 
 * How to edit the translation script to your own native language.
