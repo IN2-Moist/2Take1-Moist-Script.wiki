@@ -28,6 +28,7 @@
 * Recent_Spam_Chat_Text.txt
 * vehlist.ini
 * Zones.lua
+* target.png
 
 >\2Take1Menu\scripts\
 
