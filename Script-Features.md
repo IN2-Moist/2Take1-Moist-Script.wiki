@@ -108,21 +108,19 @@ Better Vehicle Lockon Missiles v3 <delay modifier> **This Feature disables fire 
 > Version Succesor from the previous versions of this function. This will Replace the current weaponised vehicle lockon missiles & replace them with ruiner class missiles which have better tracking. This will also lockon to the driver rather than Vehicle so if they were to eject/bail from vehicle before missile gets their vehicle they Bail Fail! and get killed! shots should look more legit 800 delay or more.
 
 Missiles from any vehicle
-	Shoots a missile in a static forward direction without target lockon from the front of any vehicle
+> Shoots a missile in a static forward direction without target lockon from the front of any vehicle
 
 Any Vehicle Lockon Missiles (Players)
-	Custom Missile System Designed by myself for Player lock on Targeting for missiles in any vehicle.
-        For vehicles already equiped with lockon missiles it will utilise both my targeting and the vehicle targeting to find a target,
-        if no nearby player is targetable it will use the vehicle lock on targeting to give you another target useful for the need to kill npcs.
-        This Feature is designed to target players even on foot as long as they are in front of you they get a lock on.
+> Custom Missile System Designed by myself for Player lock on Targeting for missiles in any vehicle.
+For vehicles already equiped with lockon missiles it will utilise both my targeting and the vehicle targeting to find a target,
+if no nearby player is targetable it will use the vehicle lock on targeting to give you another target useful for the need to kill npcs.
+This Feature is designed to target players even on foot as long as they are in front of you they get a lock on.
 
 Vehicle Missiles from my Ass <delay modifier>
-	Shoots additional Lockon Missiles at locked on target, this version Keeps the last Target and shoots missiles locked onto the target even if the target
-	is not visible on screen (its behind you for instance) this will cause your missiles to shoot at any direction. Your Vehicle is safe using this as you
-	can not damage your vehicle with them.
+> Shoots additional Lockon Missiles at locked on target, this version Keeps the last Target and shoots missiles locked onto the target even if the target is not visible on screen (its behind you for instance) this will cause your missiles to shoot at any direction. Your Vehicle is safe using this as you can not damage your vehicle with them.
 	
 OnFoot Lockon Missiles
-	Shoots an additional Ruiner Missile at the target locked onto via your homing launcher.
+> Shoots an additional Ruiner Missile at the target locked onto via your homing launcher.
 
 
 ```
