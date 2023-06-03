@@ -1,0 +1,318 @@
+
+*  (Incomplete WIP)
+
+* Translating MoistScript NG To Another Language
+
+** Versioning Translation as of 3.0.2.5
+
+*** What does this mean?
+
+#+BEGIN_QUOTE
+This means each update changes will be clearly identified using code commenting examples of each type of identifiers are explained and exampled below
+#+END_QUOTE
+* 
+* 
+
+** | LUA Code Commenting |
+* 
+* 
+
+| Code Example |
+
+** Single Line comment
+
+#+BEGIN_EXAMPLE
+-- Myfeature.name = "Sucker"
+ #+END_EXAMPLE
+
+#+BEGIN_QUOTE
+The start of the line to comment must have 2 hyphen --
+anything on that line after the hyphen -- will be commented out and not processed during execution of the code
+#+END_QUOTE
+
+** Multi Line comment
+
+#+BEGIN_EXAMPLE
+--[[ Myfeature.name = "Sucker"
+     MySuckerFeat.name = "2nd Line Sucker Thing"
+]]
+ #+END_EXAMPLE
+
+#+BEGIN_QUOTE
+The start of the line to comment must have:
+
+[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Translating-The-Script/_edit#multi-line-comment][2 hyphens followed by 2 open square brackets anything on that line and any line below until you close the comment with 2 close square brackets]]
+
+will be the comment anything outside of this will be processed as code
+
+So like the single line comment anything after the starting code for the comment until the closing code will be commented out and not processed during execution of the code.
+
+#+END_QUOTE
+
+* 
+* 
+
+** | Example Build Indicators |
+
+* 
+* 
+
+| Commented Code |
+
+#+BEGIN_EXAMPLE 
+--[[INFO:[3.0.2.9]
+start:]] 
+ #+END_EXAMPLE
+
+| Explanation |
+
+#+BEGIN_EXAMPLE 
+[[INFO:[3.0.2.9] > this identifies version number the below items changed or were added
+start:]]         > This identifies the start of the additions from the above version number
+ #+END_EXAMPLE
+
+#+BEGIN_QUOTE
+Each version With additions will start like this anything below start is new until you see the end see below code
+#+END_QUOTE
+
+| Commented Code |
+
+#+BEGIN_EXAMPLE 
+--[[INFO:[3.0.3.0][Removed]
+start:]] 
+ #+END_EXAMPLE
+
+| Explanation |
+
+#+BEGIN_EXAMPLE 
+[[INFO:[3.0.3.0][Removed] > this identifies version number the below items were removed so
+                            these need to be removed completely or commented out with -- at the start of the line
+                            Removed Features existing in the translation still and not existing in the script will
+                            Will Crash Your Game Without warning!
+
+start:]]         > This identifies the start of the Removed features
+ #+END_EXAMPLE
+* 
+* 
+
+*** Removed existing features (IMPORTANT STEP EACH UPDATE)
+* 
+* 
+
+#+BEGIN_QUOTE
+Removed features will be commented out already its highly important to comment these or remove them completely
+(Failure to remove them after an update will cause the game to crash if they no longger exist! so this is important step)
+#+END_QUOTE
+
+| Commented Code |
+
+#+BEGIN_EXAMPLE 
+--[[INFO:[3.0.3.0][Changed]
+start:]]
+ #+END_EXAMPLE
+
+| Explanation |
+
+#+BEGIN_EXAMPLE
+--[[INFO:[3.0.3.0][Changed]  > Identifies Changed Features 
+                              (Features that have changed name or details
+                               maybe even functionality has Changed completely)
+
+start:]]                     > Start of Changes
+ #+END_EXAMPLE
+#+BEGIN_QUOTE
+Start of Changes to existing features
+#+END_QUOTE
+
+
+
+| Commented Code |
+
+#+BEGIN_EXAMPLE 
+--[[
+end:]]
+#+END_EXAMPLE
+
+| Explanation |
+
+#+BEGIN_EXAMPLE 
+--[[            > Starts End of last Indicator
+end:]]          > Indicates the end of Additions, changes or Removals. Since the last indicator (Info: verison + Changed / removed etc)
+#+END_EXAMPLE
+
+#+BEGIN_QUOTE
+End of Changes indicated above this with Start
+#+END_QUOTE
+
+* 
+* 
+
+
+*** | End of Examples |
+
+* 
+* 
+
+
+* How to edit the translation script to your own native language.
+
+*** The following Code Examples are small Snippets from the actual Script you need to edit.
+
+#+BEGIN_QUOTE
+
+ **DO-NOT-EDIT** : Changing these will break the script completely
+
+ **EDIT**        : This is the part to translate/Edit
+
+#+END_QUOTE
+
+
+* 
+* 
+
+These Indicators for Edit or Not are indicated between **`|`** --Above Function code-- **`|`** or for irrelevant code parts Do not Edit is at the right end of the line
+
+Hopefully that will make it clear for people who have never edited code before. All edits / Translations **Must** be surrounded or enclosed within Quotation Marks  **`" "`**
+So after the **` = `** a single space then: **`"This is my Translation"`**
+
+* 
+* 
+#+BEGIN_QUOTE
+The First Part of the script file
+#+END_QUOTE
+
+#+BEGIN_EXAMPLE 
+local Moist_Translate = {lang = "EN"}
+Moist_is_Translated = true
+ScriptConfig.MyLang = Moist_Translate.lang
+MoistScript_NG_Translation_Version = "3.0.2.5"
+if MoistScript_NextGen ~= MoistScript_NG_Translation_Version then
+	menu.notify("MoistScript_NG Version & Translation Version are not The Same ! ! !", "", 30, 0xff0000ff)
+return
+end
+#+END_EXAMPLE
+
+#+BEGIN_QUOTE
+MoistScript_NG_Translation_Version = "3.0.2.5"
+
+This needs to be updated when you complete the update to your translation script as the translation will not execute if the versions are not the same! adjust the numbers in between quotation/speech marks : "3.0.2.9"
+
+this is done intentionally to avoid unwanted crashes if something has been removed
+#+END_QUOTE
+
+* 
+* 
+
+Probably a Good Practice Would be to add an Identifier as to the language translated to, this can be done by editing the below code which is at the very top of the file:
+#+BEGIN_EXAMPLE 
+
+|     **DO-NOT-EDIT**          |EDIT|
+local Moist_Translate = {lang = "EN"}
+
+Moist_is_Translated = true **DO-NOT-EDIT**
+ScriptConfig.MyLang = Moist_Translate.lang **DO-NOT-EDIT**
+
+#+END_EXAMPLE 
+Only Edit the part in the Quotation marks **`"EN"`
+The **`{lang =`** and **`}`** at the end are essential and must not be removed!
+
+Change the EN to your translated Language code so example: **`German "DE", Russian "RU", French "FR"`**
+
+
+* 
+* 
+
+
+** Changing the Function Names
+
+#+BEGIN_QUOTE
+Some Partial Code Examples
+#+END_QUOTE
+
+**** Local Feature Example
+
+
+#+BEGIN_EXAMPLE 
+function Moist_Translate.localmenu()**DO-NOT-EDIT** 
+    |     **DO-NOT-EDIT**      |        **EDIT**        |
+    Features.LocalParent.name = "Moist Script NG 3.0.2.0"
+    |     **DO-NOT-EDIT**           |     **EDIT**   |
+    LocalFeatures.Self_Parent.name = "Player Features"
+    |     **DO-NOT-EDIT**              |     **EDIT**     |
+    LocalFeatures.Self_Teleports.name = "Teleport Features"
+    |     **DO-NOT-EDIT**             |     **EDIT**   |
+    LocalFeatures.Online_Parent.name = "Online Features"
+
+end **DO-NOT-EDIT** 
+
+#+END_EXAMPLE 
+
+**** Online Player Feature Example
+
+#+BEGIN_EXAMPLE 
+function Moist_Translate.onlinemenu_hints() **DO-NOT-EDIT**
+
+    for pid = 0, 31 do **DO-NOT-EDIT**
+
+      |        **DO-NOT-EDIT**              |       **EDIT**       |
+      FeaturesonlineParent.feats[pid].hint = "Moist Script Features"
+
+
+    end **DO-NOT-EDIT**
+
+end **DO-NOT-EDIT**
+
+#+END_EXAMPLE 
+** Changing Feature Selector Text
+
+#+BEGIN_QUOTE
+
+Changing those features with a string / named option within angle Brackets < > that can be changed
+String Features can have multiple Options each option text is within Quotation Marks, Options are then seperated with a comma (see below Example)
+#+END_QUOTE
+
+#+BEGIN_EXAMPLE 
+LocalFeatures.save_settings:set_str_data({"Save","Reset"})
+
+-- ** Options are within the Curly Brackets { } Seperated by a comma  , The Options Must be enclosed within Quotation Marks   " "   **
+
+      [1]  ,  [2] 
+   ({"Save","Reset"})
+
+#+END_EXAMPLE 
+
+
+
+**** Local String Feature Example
+
+#+BEGIN_EXAMPLE 
+function Moist_Translate.Set_StrData()
+
+LocalFeatures.setDefenceZone:set_str_data({"Self off","Others off","Self On","Others On"})
+LocalFeatures.save_settings:set_str_data({"Save","Reset"})
+
+
+
+#+END_EXAMPLE 
+
+**** Online String Feature Example
+
+
+#+BEGIN_EXAMPLE 
+function Moist_Translate.Set_Online_StrData()
+   for pid = 0, 31 do
+
+    OnlineFeatures.SE_CrashV3.feats[pid]:set_str_data({"Vector Method","Stat Method","Rando Method","Moist Method","Bit Method"})
+
+    OnlineFeatures.ProximitySurrounded.feats[pid]:set_str_data({"Blame Me","Anonymous"})
+
+   end
+end
+
+#+END_EXAMPLE 
+
+* 
+* 
+
+
+
