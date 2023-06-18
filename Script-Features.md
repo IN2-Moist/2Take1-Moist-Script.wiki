@@ -17,7 +17,7 @@
 
 
 ## Teleport Features
-> Requres The Teleport Module to be loaded
+> Requires The Teleport Module to be loaded
 
 <hr>
 
@@ -27,10 +27,10 @@
 > Drench your ped like its raining heavily or you just come out of water
 
 * ### Give My Ped Sexiness
-> Random Function i found might cause different types of reactions towards you from NPC's around the map
+> Random Function I found might cause different types of reactions towards you from NPC's around the map
 
 * ### Set Myself Ghosted to Other Players
-> Sets Ghosting to others this is also in one of the defense sphere options
+> Sets Ghosting to others this is also in one of the defence sphere options
  
 * ### Set Ped Damage Proof
 > Essentially God Mode but without Advertising that fact
@@ -46,16 +46,16 @@
 
 ## Player Vehicle Features `(Sub Features)`
 
-### CargoBob Mod
+### Cargo Bob Mod
 
-* ### CargoBob: Hook | Magnet
->Select the Type of Pickup for your CargoBob
+* ### Cargo Bob: Hook | Magnet
+>Select the Type of Pickup for your Cargo Bob
 
 * ### Magnet Pickup Strength: `modifier Value`
 > Strength of the magnet when picking things up, stronger should mean it can pickup heavier stuff
 
 * ### Magnet Effect Radius: `modifier Value`
-> Radius around the Magnet the Magnitism will effect (Area the Magnet Pulls Stuff Towards the magnet) Big Area means More Stuff is going to be attracted to the magnet, Small Area means its going to be more precise, more local to the magnet itself so should avoid attracting a shit tonn of stuff!
+> Radius around the Magnet the Magnetism will effect (Area the Magnet Pulls Stuff Towards the magnet) Big Area means More Stuff is going to be attracted to the magnet, Small Area means its going to be more precise, more local to the magnet itself so should avoid attracting a shit ton of stuff!
 
 * ### Magnet Pull Rope Length: `modifier Value`
 > Adjusts The Rope Pull Amount: so if you pick something heavy up it would pull or stretch the rope or pull it out a bit, this sets how much it can pull out when lifting
@@ -68,7 +68,7 @@
  
 
 
-## Moists Train Mod
+## Moist’s Train Mod
 
 * ### Enable Train Spawning
 > Enables Spawning of Trains and turns on Control Meter and Controller Support to control trains
@@ -77,7 +77,7 @@
 
 >>> Right Trigger :: Increase Cruise Speed or Speed Forwards
 
->>>> Right Top Bumper/Trigger(HandBrake) :: Turns on Stop Train and sets all speeds to 0.0
+>>>> Right Top Bumper/Trigger(Handbrake) :: Turns on Stop Train and sets all speeds to 0.0
 
 * ### Track Switch
 > Sets Trains enabled on other tracks (WIP) still figuring this one out
@@ -91,7 +91,7 @@
 
 * ### Spawn Train Variation
 > 23 variants can be spawned
->> Freight and Metro, Most of them are Freight Trains with Various Amount of Carrages.
+>> Freight and Metro, Most of them are Freight Trains with Various Amount of Carriages.
 
 * ### Train Cruise `Controlled With Controller / Key for Acceleration`
 > Sets Train Cruise Speed When on, train will slowly increase speed until it hits set speed
@@ -99,7 +99,7 @@
 * ### Train Speed
 > Sets Train Speed Immediately
 
-* ### Stop Train `Controlled With Controller / Key for HandBrake`
+* ### Stop Train `Controlled With Controller / Key for Handbrake`
  > used with controller control tries to stop train
 
 * ### Control Speed(Instant Insane Speed)
@@ -108,22 +108,22 @@
 >>> This Control is Extremely sensitive so speeds are insane Slightest control movement and you are going 100x faster than any jet
 
 
-* ### DeRail Train
+* ### Derail Train
 > Does as it says sets the train to a Derailed State while on
 
 
-* ###  Turbulance Modifier
-> 0.0 (No Turbulance)
->> 1.0 (Very Turbulant)
+* ###  Turbulence Modifier
+> 0.0 (No Turbulence)
+>> 1.0 (Very Turbulent)
 
 * ###  Set Air Drag Multiplier:
 > Adjust drag on vehicle caused by aircraft
 
 * ###  Altitude Level Indicator
-> Adjust to bring the Radar Aircraft Height lines on the radar on foot or other vehicles that dont use these
+> Adjust to bring the Radar Aircraft Height lines on the radar on foot or other vehicles that don’t use these
 
 * ###  Disable Plane Aileron
-> (extra rudders on the aircraft to contol roll yaw and pitch see animations below)
+> (extra rudders on the aircraft to control roll yaw and pitch see animations below)
 
 
 ### Plane Aileron Animations
@@ -156,15 +156,15 @@
   Impossible to Visibly Damage it from impacts explosions etc
 
 * ### Engine Audio:
-> Overide Current Vehicle Engine Audio
+> Override Current Vehicle Engine Audio
   List Populated from vehlist.ini
-  default preset chernobog
+  default preset Chernobog
 
 
 
 
 
-### Money Stats & Globals:
+### Money Stats & Global’s:
 
 <hr>
 
@@ -198,15 +198,15 @@
 * ###   Auto Nightclub Vault Money (Slower Method)                           **`See Info Below`**
 
  **`Info:`** 
->`NightClub Earnings Money Method for self`
->>	goto your nightclub office safe open it stand in the threshold of the doorway,
+>`Nightclub Earnings Money Method for self`
+>>	go to your nightclub office safe open it stand in the threshold of the doorway,
 	turn on and enjoy some fast cash.
-	VIP Method does not require you to even be anywhere near your nightclub can be done While otherside of the map Killing Noobs.
-	Non Vip Version will periodically pause for a moment to allow transactions to clear and transfer the money into your bank!
+	VIP Method does not require you to even be anywhere near your nightclub can be done While other side of the map Killing Noobs.
+	Non VIP Version will periodically pause for a moment to allow transactions to clear and transfer the money into your bank!
 	I found this to be slower in full sessions solo takes no time at all to clock up a few million!
-	Dont Be retarded with its use!
+	Don’t Be retarded with its use!
 	Few Million every now and then do some other stuff then you should be ok!
-	i have done this for a few weeks got 3 bil in the bank now and no issues
+	I have done this for a few weeks got 3 bil in the bank now and no issues
 	just be casual with its use!
 
 <hr>
@@ -216,9 +216,20 @@
 # Moist's Weapon Mods
 
 <hr>
+
 ### Moist's Weapon Mod Options
 
 <hr>
+
+* ### Don’t Lock-on to my Friends
+> This is Part of : **`Any Vehicle Lock-on Missiles (Players)`** Since My Targeting System Does not really care about who people are and locks on to the nearest player visible on screen or in line of sight, this will stop it Making a target of any friends or players with the script exclusion set on. This will also not target God Mode Players since it would locking to them if they were loading in and not spawned yet.
+
+* ### Lock-on for any vehicle Exclude Aircraft
+> Another Part of : **`Any Vehicle Lock-on Missiles (Players)`**  This will stop the weapons of an aircraft being taken over by the script Feature, since this disables the vehicle attack input and uses it to execute the features weapon can be annoying if u trying to shoot a player with Lazer cannons, this will disable it for these kinds of vehicle.
+
+* ### Speed of Missiles:
+> Like it states sets the actual speed the missiles in `Moist’s Weapon Mods` travel, each feature adds additional speed to the missiles taking consideration of the speed you are traveling so as not to shoot and end up being faster than the missile and colliding with it.
+
 
 <hr>
 
@@ -227,7 +238,7 @@
 <hr>
 <hr>
 
-* ### Sub Guided Missiles (+)Range (-)CoolDown
+* ### Sub Guided Missiles (+)Range (-)Cooldown
  >	Extends the Range of the Submarine Guided Missiles, & Removes Any Cooldown Between Shots.
 
 <hr>
@@ -242,12 +253,12 @@
 
 <hr>
 
-* ### StoneHatchet NoCoolDown & Duration Increase
+* ### Stone Hatchet No Cooldown & Duration Increase
 > Removes Cooldown between activations and increases the Duration to a really long Duration.
 
-* ###  Weapon Unlimtied Ammo Clip <toggle>
+* ###  Weapon Unlimited Ammo Clip <toggle>
 > unlimited is like Rapid Fire / No Reload
- Using a Homing Launcher you can lockon and spam rockets without having to reload at all
+ Using a Homing Launcher you can lock-on and spam rockets without having to reload at all
 
 * ###  Spawn Gun Van nearby
 > Spawns the Gunvan you find around the map randomly close to your current location.
@@ -258,10 +269,10 @@
 >> Modifies The Explosion Radius of your Current Weapon if it has explosive ammo
 
 ###  **`||  Warning:   ||`** 
->>setting this at 200 on a Homing launcher and you create an explosion the size of the city and take out alot of players in the process !! Once this is set on a specific weapon its effect will stay on that weapon until you switch too it and set the area of effect back to at least 1.0
+>>setting this at 200 on a Homing launcher and you create an explosion the size of the city and take out a lot of players in the process !! Once this is set on a specific weapon its effect will stay on that weapon until you switch too it and set the area of effect back to at least 1.0
 
 * ### Destroy Projectiles
->  this will explode any weapon projectiles i have currently added still needs further testing as not all seem to work, mk2 missile wont get destroyed but likes of a ruiner you shoot a missile it goes boom along with you. This will also explode players when they equip homing launcher, rpg firework launcher etc soon as they switch to it the missile in the chamber is detected and exploded.
+>  this will explode any weapon projectiles I have currently added still needs further testing as not all seem to work, mk2 missile wont get destroyed but likes of a Ruiner you shoot a missile it goes boom along with you. This will also explode players when they equip homing launcher, rpg firework launcher etc soon as they switch to it the missile in the chamber is detected and exploded.
 >>**`Current Projectiles Added:`**
 >>> "WEAPON_GRENADE","WEAPON_STICKYBOMB","VEHICLE_WEAPON_TANK","VEHICLE_WEAPON_SPACE_ROCKET","WEAPON_RPG",
  "VEHICLE_WEAPON_PLANE_ROCKET","VEHICLE_WEAPON_PLAYER_LASER","VEHICLE_WEAPON_PLAYER_BULLET","WEAPON_HOMINGLAUNCHER","WEAPON_STINGER",
@@ -274,33 +285,36 @@
 
 <hr>
 
-# Moists Weapon Mods
+# Moist’s Weapon Mods
 
-* ### Moists Orbital Gun
+<hr>
+
+* ### Moist’s Orbital Gun
 > Better than the impact orbital strike in MoistScript 2.x.x.x
  Shots are more reliable & all Explosions are Orbital Explosions with Actual Orbital Sound and PTFX All Kills using this is like using the orbital cannon itself, players get Obliterated by you!
 
 * ### Homing Aim
-> Shoot Aditional Homing Missile at target your aiming at
+> Shoot Additional Homing Missile at target your aiming at
 	
-* ### Better Vehicle Lockon Missiles v3 <delay modifier>       **`This Feature disables fire input control for your vehicle`**
-> Version Succesor from the previous versions of this function. This will Replace the current weaponised vehicle lockon missiles & replace them with ruiner class missiles which have better tracking. This will also lockon to the driver rather than Vehicle so if they were to eject/bail from vehicle before missile gets their vehicle they Bail Fail! and get killed! shots should look more legit 800 delay or more.
+* ### Better Vehicle Lock-on Missiles v3 <delay modifier>       **`This Feature disables fire input control for your vehicle`**
+> Version Successor from the previous versions of this function. This will Replace the current weaponised vehicle lock-on missiles & replace them with Ruiner class missiles which have better tracking. This will also lock-on to the driver rather than Vehicle so if they were to eject/bail from vehicle before missile gets their vehicle they Bail Fail! and get killed! shots should look more legit 800 delay or more.
 
 * ### Missiles from any vehicle
-> Shoots a missile in a static forward direction without target lockon from the front of any vehicle
+> Shoots a missile in a static forward direction without target lock-on from the front of any vehicle
 
-* ### Any Vehicle Lockon Missiles (Players)
+* ### F-160 Raiju Explosive Cannons Upgrade
+> Designed to make the Raiju Explosive MG Like the Original Lazer Cannons, this feature makes this jet Over Powered and a Number One Griefing Tool! Stealth Attacks are quick and easy with this enabled! Only Works with the Raiju Jet!
+* ### Any Vehicle Lock-on Missiles (Players)
 > Custom Missile System Designed by myself for Player lock on Targeting for missiles in any vehicle.
-For vehicles already equiped with lockon missiles it will utilise both my targeting and the vehicle targeting to find a target,
-if no nearby player is targetable it will use the vehicle lock on targeting to give you another target useful for the need to kill npcs.
+For vehicles already equipped with lock-on missiles it will utilise both my targeting and the vehicle targeting to find a target,
+if no nearby player is targetable it will use the vehicle lock on targeting to give you another target useful for the need to kill NPC’s.
 This Feature is designed to target players even on foot as long as they are in front of you they get a lock on.
 
 * ### Vehicle Missiles from my Ass `<delay modifier>`
-> Shoots additional Lockon Missiles at locked on target, this version Keeps the last Target and shoots missiles locked onto the target even if the target is not visible on screen (its behind you for instance) this will cause your missiles to shoot at any direction. Your Vehicle is safe using this as you can not damage your vehicle with them.
+> Shoots additional Lock-on Missiles at locked on target, this version Keeps the last Target and shoots missiles locked onto the target even if the target is not visible on screen (its behind you for instance) this will cause your missiles to shoot at any direction. Your Vehicle is safe using this as you can not damage your vehicle with them.
 	
-* ### OnFoot Lockon Missiles
+* ### On Foot Lock-on Missiles
 > Shoots an additional Ruiner Missile at the target locked onto via your homing launcher.
-
 
 <hr>
 
@@ -308,32 +322,29 @@ This Feature is designed to target players even on foot as long as they are in f
 
 <hr>
 
-* ###  Set Below Values Manually
-
+* ### Set Below Values Manually
 >  Will Adjust all values below to this one
   if you just activate the option and value has not changed Input box will popup so you can set this manually
 
- * ###  Anti Player Vehicle
-> Specifically Tarets Player Vehicles, do note that if you make a defense sphere and go too far away from it the vehicle detected will probably get missed due to long distance vehicles not detected far away the actual position of the player detected would be incorrect.
+* ### Anti Player Vehicle
+> Specifically Targets Player Vehicles, do note that if you make a defence sphere and go too far away from it the vehicle detected will probably get missed due to long distance vehicles not detected far away the actual position of the player detected would be incorrect.
 
-* ###   Anti Player Ped
-
+* ### Anti Player Ped
 >  Improved Since Last Release: Player in any vehicle goes in sphere they get Destroyed WIP needs some tweaking maybe a little over the top
-  Anti Player Ped does same as above only they dont need to be in any vehicle
+  Anti Player Ped does same as above only they don’t need to be in any vehicle
 
- * ###  Anti Projectile
-
->  Should prevent projectiles and weapons fire in the sphere
-  has been said in game that people were unable to use some weapons like lazer cannons but this also can be effected by zone flag settings below
-  
-* ###   WayPoint Anti Player Ped
+* ### Anti Projectile
+> Should prevent projectiles and weapons fire in the sphere
+  has been said in game that people were unable to use some weapons like Lazer cannons but this also can be effected by zone flag settings below
+ 
+* ###   Waypoint Anti Player Ped
 >  Same as The Above "Anti Player Ped", only the location of it can be set manually to anywhere on the map you can place a waypoint!
 
-* ###   Zone Flags for: 
+* ### Zone Flags for: 
 >**`< Self off | Others off | Self on | Others on>`**
 >>  turns Defence zone flags on / off depending on option for players
 
-* ###  Remove All Air Defense Zones
->  This will literallly remove any Yacht Defences set seems to also partially work for player yachts cant shoot in the area but does not take you out Updated this to a loop function so defence sphere does not get re-enabled.
-```
+* ### Remove All Air Defence Zones
+> This will literally remove any Yacht Defences set seems to also partially work for player yachts cant shoot in the area but does not take you out Updated this to a loop function so defence sphere does not get re-enabled.
+
 
