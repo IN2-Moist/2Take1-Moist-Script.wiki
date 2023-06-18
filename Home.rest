@@ -1,87 +1,127 @@
  Welcome to the 2Take1-Moist-Script wiki!
 
-![Cheaters Always Win With Moist Script NG](https://media.discordapp.net/attachments/1043788232577523726/1094277806386593822/Rstar.png?width=1170&height=650)
-
 Layout of the Script Within the Menu
 
 
- Local
-		
-		Moist Script NG 3.0.2.5
-			
-			Player Features
-				
-				Teleport Features
-				
-				Player Ped Features
-			
-				Player Vehicle Features
-					Cargo Bob Mod
-					Moist's Train Mod
-						
-			Online Features
-				Player History
-				Session Griefing
-				Session Kick Functions
-						
-			Moist's Weapon Mods
-				Moist's Weapon Mod Options
-				Weapon Related Functions
-				Portable Defence Sphere
+Local Features
 
-			Money Stats & Globals 		<- here <- 	Nightclub Vault money Methods
+				Moist Script NG 3.0.2.5
+
+					Player Features
+
+
+						Teleport Features
+
+
+						Player Ped Features
+
+
+						Player Vehicle Features
+						
+							Cargo Bob Mod
+							
+							Moist's Train Mod
+
+
+					Online Features
+					
+						Player History
+						
+						Session Griefing
+						
+						Session Kick Functions
+						
+
+
+				Moist's Weapon Mods
 				
-			Moists Session Attributes
-			
-			Chat Features
-				Chat Options
+					Moist's Weapon Mod Options
+					
+					Weapon Related Functions
+					
+					Portable Defence Spheres
+					
+					
+
+				Money Stats & Globals 		<- here <- 	Nightclub Vault money Methods
+
+				Moists Session Attributes
+
+				Chat Features
+					
+					Chat Options
+
+
+				World Features
 				
-			World Features
-				Atmospheric Lighting
+					Atmospheric Lighting
+
 					Atmospheric Lighting Modifiers
 					
-				Weather Functions
-				Alarm Zones (Local Only)
+					Weather Functions
 				
-			Game UI Enhancements
-			
-			Radar Enhancements
-				Projectile Radar
+					Alarm Zones (Local Only)
+
+
+				Game UI Enhancements
+
+				Radar Enhancements
 				
-			Features Testing
-				Camera Functions
+					Projectile Radar
+
+
+				Features Testing
 				
-			Entity Functions & Tools
-			
-			Moist Script Loader
-			
-			Moist Script Settings
-				Save Settings Options
+					Camera Functions
+
+				Entity Functions & Tools
+
+				Moist Script Loader
+
+				Moist Script Settings
 				
-				Script Update Options
-				
-				Moist Script HOTKEYS
-				
-				Detections & Protections
-					Blacklist Module
-					Modder Flagging
-				
+					Save Settings Options
+
+					Script Update Options
+
+					Moist Script HOTKEYS
+
+					Detections & Protections
+					
+						Blacklist Module
+						
+						Modder Flagging
+
+
 				Load Moist Script Modules
 					Custom Lists for Features
-# 
-# Online
 
-		Moist Script NG 3.0.2.5
-			Remove Player
-			Player Options
-			Teleport Options
-			Player Vehicle Options
-				Decorators
-			Player Info
-			Player IP Info
-			Troll & Annoy
-			Grief This Cunt
-			Grief Others (Frame Player)
-			Script Events
-			Player Pickups
-		Player Attributes
+Online Features
+
+			Moist Script NG 3.0.2.5
+
+				Remove Player
+
+				Player Options
+
+				Teleport Options
+
+				Player Vehicle Options
+
+					Decorators
+
+				Player Info
+
+				Player IP Info
+
+				Troll & Annoy
+
+				Grief This Cunt
+
+				Grief Others (Frame Player)
+
+				Script Events
+
+				Player Pickups
+
+			Player Attributes
