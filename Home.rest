@@ -5,7 +5,7 @@ Layout of the Script Within the Menu
 
 Local Features
 
-				Moist Script NG 3.0.2.5
+				Moist Script NG 3.0.x.x
 
 					Player Features
 
@@ -98,7 +98,7 @@ Local Features
 
 Online Features
 
-			Moist Script NG 3.0.2.5
+			Moist Script NG 3.0.x.x
 
 				Remove Player
 
