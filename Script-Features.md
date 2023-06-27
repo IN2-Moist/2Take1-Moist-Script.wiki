@@ -304,6 +304,10 @@
 
 * ### F-160 Raiju Explosive Cannons Upgrade
 > Designed to make the Raiju Explosive MG Like the Original Lazer Cannons, this feature makes this jet Over Powered and a Number One Griefing Tool! Stealth Attacks are quick and easy with this enabled! Only Works with the Raiju Jet!
+
+* ### F-160 Raiju Stealth Mode Bombs `[ Standard | Cluster | Incendiary | Gas ]`
+> Selectable Bomb Types, this feature only works while your Raiju is in stealth Mode! uses the same fire control as the Jet Cannons
+
 * ### Any Vehicle Lock-on Missiles (Players)
 > Custom Missile System Designed by myself for Player lock on Targeting for missiles in any vehicle.
 For vehicles already equipped with lock-on missiles it will utilise both my targeting and the vehicle targeting to find a target,
