@@ -230,6 +230,8 @@
 * ### Speed of Missiles:
 > Like it states sets the actual speed the missiles in `Moist’s Weapon Mods` travel, each feature adds additional speed to the missiles taking consideration of the speed you are traveling so as not to shoot and end up being faster than the missile and colliding with it.
 
+* ### Bypass Raiju Only & Allow Other Vehicles
+> Specifically made for the new Raiju Cannons Upgrade feature, enabling this will allow this feature to work for some other select Aircraft. Currently i have added support for B11 Strikeforce, P-996 Lazer and the rouge. As with the Raiju it will increase and improve the default explosive miniguns on these aircraft assuming your current vehicle weapon is cannons and Missile or Bombs.
 
 <hr>
 
@@ -260,8 +262,8 @@
 > unlimited is like Rapid Fire / No Reload
  Using a Homing Launcher you can lock-on and spam rockets without having to reload at all
 
-* ###  Spawn Gun Van nearby
-> Spawns the Gunvan you find around the map randomly close to your current location.
+* ###  Spawn Gun Van nearby & Enable Railgun
+> Spawns the Gunvan you find around the map randomly close to your current location and adds the now missing and unpurchasable Railgun to the cans inventory, please note this van seems to only visible in your game remote players see nothing!.
 
 * ###   Explosion Area of Effect       **`|    See Warning Below    |`**
 
@@ -302,8 +304,14 @@
 * ### Missiles from any vehicle
 > Shoots a missile in a static forward direction without target lock-on from the front of any vehicle
 
+* ### Replace F-160 Raiju Cannons:
+> Selectable Weapon you would like to use in addition to the Raiju Default
+
 * ### F-160 Raiju Explosive Cannons Upgrade
 > Designed to make the Raiju Explosive MG Like the Original Lazer Cannons, this feature makes this jet Over Powered and a Number One Griefing Tool! Stealth Attacks are quick and easy with this enabled! Only Works with the Raiju Jet!
+
+* ### F-160 Raiju Weapon Damage Modifier
+> Adjustable Modifier Value to increase the damage caused by the Cannons Upgrade Feature.
 
 * ### F-160 Raiju Stealth Mode Bombs `[ Standard | Cluster | Incendiary | Gas ]`
 > Selectable Bomb Types, this feature only works while your Raiju is in stealth Mode! uses the same fire control as the Jet Cannons
