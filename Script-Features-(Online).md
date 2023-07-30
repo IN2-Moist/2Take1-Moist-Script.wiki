@@ -1,10 +1,17 @@
 # MoistScript NG Online Player Features
 
-## **Integerated Features into Online -> Lobby
+<hr>
+
+## Integerated Features into Online -> Lobby
 
 #### Moists Force Script Host (Non VIP Version)
 
 > This is a little work around for forcing script host without the need for having a VIP Subscription. Might not be as instant as the menus version but its a fairly good work around to do same thing.
+
+<hr>
+
+
+# Online Features
 
 ### Remove Player
 
