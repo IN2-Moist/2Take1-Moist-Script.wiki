@@ -9,6 +9,15 @@ Local Features
 
 					Player Features
 
+                                                Weapon Features
+
+                                                    Moist Weapon Mods
+
+                                                         Moist Weapon Mods Options
+
+                                                         Portable Defence Sphere
+
+                                                    Weapon Related Functions
 
 						Teleport Features
 
@@ -103,6 +112,8 @@ Online Features
 				Remove Player
 
 				Player Options
+
+                                Spawn Options
 
 				Teleport Options
 
