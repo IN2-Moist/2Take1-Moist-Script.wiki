@@ -27,4 +27,4 @@ Part B the text to the right of the equals sign is the part to edit change this 
 Simply click load translation to update the script
 
 
-![script-translation-options](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/3b810fd4-6066-4c87-b89a-3787098c590f)
+[[https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/3b810fd4-6066-4c87-b89a-3787098c590f]]
