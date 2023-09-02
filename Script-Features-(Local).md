@@ -36,7 +36,10 @@
 > Essentially God Mode but without Advertising that fact
 
 * ### Turn Me into a Cop
-> (not outfit related makes your ped like a cop so you get ignored by cops get a cop cone on radar when wanted)
+> (not outfit related)
+> makes your ped like a cop so you get ignored by cops except swat and military who will shoot at you. You also get a cop cone on radar when wanted
+
+> Side effect of this feature when idle your character can take on a mind of its own and start attacking or driving by itself as if it was a cop.
  
 <hr>
 
