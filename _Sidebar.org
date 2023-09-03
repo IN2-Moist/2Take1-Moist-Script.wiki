@@ -2,8 +2,10 @@
 
 |Wiki Page Contents|Link|
 |Installation & Setup|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Installation-&-Setup]]|
-|Script (In Game) Features|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features]]|
-|Translating The Script|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Translating-The-Script]]|
+|Script Features (Local)|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features-(Local)][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features-(Local)]]|
+|Script Features (Online)|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features-(Online)][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Features-(Online)]]|
+|Script Modules(More Features)|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Modules-(Extra-Features)][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Script-Modules-(Extra-Features)]]|
+|Translating The Script|[[https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Translating-The-Script][https://github.com/IN2-Moist/2Take1-Moist-Script/wiki/Translating-The-Script]]|
 
 
 * Wiki Under Construction
