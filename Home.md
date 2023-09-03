@@ -1,7 +1,9 @@
 #  Welcome to the 2Take1-Moist-Script wiki!
 
 
+# ![MoistScriptHeader](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/81ea64ac-ec39-4015-abf2-b9cd0d951759)
 
+<hr>
 
 ![aa](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/7be8bc3b-b62a-48c2-8e2b-4a798d577352)
 
