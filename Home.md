@@ -1,6 +1,8 @@
 #  Welcome to the 2Take1-Moist-Script wiki!
 
 
+
+
 ![aa](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/7be8bc3b-b62a-48c2-8e2b-4a798d577352)
 
 Layout of the Script Within the Menu
@@ -28,6 +30,7 @@ Moist Script NG 3.0.x.x
 
 		Player Ped Features
 
+![MoistScriptHeader](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/e05fa320-8436-48bd-bd79-148435ced46f)
 
 		Player Vehicle Features
 				
