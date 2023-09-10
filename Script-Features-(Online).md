@@ -15,7 +15,7 @@
 
 ### Remove Player
 
-- Bail Kick
+
 - Micheal Error Kick
 - Script Kick
 - Random Script event spam
