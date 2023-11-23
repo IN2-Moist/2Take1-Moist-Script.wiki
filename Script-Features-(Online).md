@@ -16,16 +16,16 @@
 ### Remove Player
 
 
-- Micheal Error Kick
+- Michael Error Kick
+- Rando Crash Kick
 - Script Kick
-- Random Script event spam
-- Script Event <value> (Modifier value and amount useable is dependable on your kicks.ini
-- Script Event < Vector Method | Stat Method | Moist Method | Bit Method > 
-- Script Event v2.0 < Vector Method | Stat Method | Moist Method | Bit Method > 
-- Script Event v3.0 < Vector Method | Stat Method | Moist Method | Bit Method > 
+- Script Kick V2
+- Send Events < Vector Method | Stat Method | Moist Method | Bit Method > 
+- UFO Parachute Model Crash
 - Parachute Model Crash
 - Lester Cummy WindSock Crash (This will almost Certainly Kill The Entire Session!)
 - Use Ruiner Crash
+- Ruiner Crash V2
 - Test Crash (Teleports Player to Kill Barrier and trys force their character to Control Their Veichle with crashy values)
 
 
