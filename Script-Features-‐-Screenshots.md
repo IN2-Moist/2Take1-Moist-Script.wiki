@@ -5,7 +5,6 @@
 ## WIP Images need to be organised!
 
 
-![removeplayer options](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/bf662edc-14d8-4f27-8ffb-e67dad1ea590)
 
 ![alarm-zones](https://github.com/IN2-Moist/2Take1-Moist-Script/assets/4621091/c8301579-f0d7-4b8a-885e-aa2e9f6e2c40)
 
